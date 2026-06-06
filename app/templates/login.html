@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><head><title>AI BIT Prediction System</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head><body class="login-body">
+<div class="login-shell">
+  <div class="login-hero glass reveal"><span class="eyebrow">NAPS BIT Capstone • Random Forest ML</span><h1>AI Student Productivity & Performance Prediction</h1><p>A futuristic academic support system for students, teachers and administrators.</p><div class="login-chips"><span>Risk Prediction</span><span>BIT Subjects</span><span>Trimester Results</span><span>Teacher Intervention</span></div></div>
+  <form class="login-card glass reveal" method="post" action="/login"><h2>Secure Demo Login</h2><p class="muted">Use admin/123, teacher/123, or student username/123.</p>{% if error %}<div class="alert-box">{{ error }}</div>{% endif %}<label>Username</label><input name="username" placeholder="admin" required><label>Password</label><input name="password" type="password" placeholder="123" required><button class="primary">Launch Dashboard</button><a href="/demo" class="ghost-link">Open combined presentation demo</a></form>
+</div></body></html>

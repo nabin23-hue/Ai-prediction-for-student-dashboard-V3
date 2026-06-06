@@ -1,0 +1,19 @@
+FINAL UI + ACADEMIC STRUCTURE UPGRADE NOTES
+
+Major upgrades added:
+1. Modern futuristic AI-style interface with glass panels, gradients, animations and clean role-based pages.
+2. Random Forest remains the main ML prediction engine.
+3. Students now belong to BIT Year 1, Year 2 or Year 3.
+4. Students can choose 1 to 4 BIT subjects through a dedicated Subject Selection page.
+5. Three trimester periods are included:
+   - Trimester 1 2026: due 2026-05-22, results 2026-06-12
+   - Trimester 2 2026: due 2026-09-25, results 2026-10-16
+   - Trimester 3 2026: due 2027-02-05, results 2027-02-26
+6. Subject results include Assessment 1, Assessment 2, Exam, Final Mark, Grade and Status.
+7. Teacher view is separated from Admin view for a more professional role setup.
+8. Admin manages institutional records, enrolment year, trimester and student data.
+9. Student dashboard focuses on personal support, subject plan, grades, goals and AI recommendation.
+10. Teacher dashboard focuses on intervention, class monitoring and academic risk.
+
+Presentation explanation:
+This upgrade makes the system look like a professional university academic analytics platform rather than a simple student score calculator. It supports the ITS320 capstone requirement by showing design, implementation, testing, professional responsibility and stakeholder-specific dashboards.
